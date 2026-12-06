@@ -21,7 +21,7 @@ dev = [
     "lefthook>=2.1.9",
     "pytest-cov>=7.1.0",
     "requests>=2.34.2",
-    "ruff>=0.14.14",
+    "ruff>=0.14.14,<0.15",
     "faker>=40.23.0",
     "taskipy>=1.14.1",
 ]

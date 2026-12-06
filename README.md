@@ -1,23 +1,32 @@
-# Pozole | Flask REST API QA Showcase
+# Mise en Place
 
-[![Coverage Status](https://coveralls.io/repos/github/acostajs/vanier-pozole/badge.svg?branch=main)](https://coveralls.io/github/acostajs/vanier-pozole?branch=main)
+[![Coverage Status](https://coveralls.io/repos/github/acostajs/mise-en-place/badge.svg?branch=main)](https://coveralls.io/github/acostajs/mise-en-place?branch=main)
 
-A REST API built with **Flask** to manage restaurant employees and work shifts.
+A **Flask REST API** for restaurant staff scheduling: manage employees and plan their shifts. It comes with a terminal client built with **Textual** to manage the data from the command line.
 
-Although the application provides a complete backend for employee scheduling, the main purpose of this repository is to showcase my **Software QA and Test Automation** skills. The project demonstrates how to test REST APIs using unit, integration, smoke, and performance testing, along with automated quality checks and continuous integration.
+This is the first version of **Mise en Place**, which is being rebuilt as a scheduling **SaaS** for restaurants, with a **FastAPI** backend and a **React + Next.js** frontend.
+
+The API is covered by unit, integration, smoke and Locust load tests, with **99% test coverage** and checks running in CI.
+
+🌐 Project page: [acostajs.github.io/pages/mise-en-place.html](https://acostajs.github.io/pages/mise-en-place.html)
 
 ---
 
-# What This Project Demonstrates
+# Features
 
-This repository highlights my experience with:
+* REST endpoints to create, read, update and delete employees and shifts
+* Request validation and serialization with Marshmallow
+* SQLite database through Flask-SQLAlchemy
+* Terminal client (Textual) with employees, shifts and logs tabs
 
-* Building automated API tests with **pytest**
-* Writing **unit, integration, smoke, and performance tests**
-* Testing REST endpoints, validation, and database workflows
-* Measuring API performance with **Locust**
-* Enforcing code quality with **Ruff** and **Git hooks**
-* Running automated checks with **GitHub Actions**
+---
+
+# Roadmap: Mise en Place SaaS
+
+* Move the backend to **FastAPI** with PostgreSQL
+* Build the web app in **React, TypeScript and Next.js**
+* Accounts for restaurants and their teams, weekly schedule planning and shift swaps
+* Deploy a live demo
 
 ---
 
@@ -57,6 +66,10 @@ backend/
     app.py
     database.py
     schemas.py
+
+tui/
+    app.py
+    client.py
 
 tests/
     integration/
